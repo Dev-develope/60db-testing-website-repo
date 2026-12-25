@@ -1,10 +1,3 @@
-# 60db-dummy-site
+# guestbook-demo
 
-Vite, React, TypeScript and Tailwind CSS.
-
-```sh
-npm install
-npm run dev
-```
-
-`npm run build` writes the finished website to `dist/`. A server for it must answer unknown addresses with index.html.
+Pushed by the 60db QA pass.
